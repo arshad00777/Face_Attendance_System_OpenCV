@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+attendance.db
+dataset/student_*/
+models/*.yml
+attendance/*.csv
